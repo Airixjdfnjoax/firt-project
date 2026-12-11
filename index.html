@@ -6,9 +6,9 @@
   <title>DEEZZY — Kho Lưu Trữ Số Cá Nhân</title>
   <meta
     name="description"
-    content="Project của Đỗ Minh Đức (Deezzy) tại Cam Đường, Lào Cai, Việt Nam — khám phá lập trình, phát triển web, điện tử DIY, ESP32 và sáng tạo số."
+    content="Kho lưu trữ số cá nhân của Đỗ Minh Đức (Deezzy) tại Cam Đường, Lào Cai, Việt Nam — khám phá lập trình, phát triển web, điện tử DIY, ESP32 và sáng tạo số."
   >
-  <meta name="theme-color" content="#07090D">
+  <meta name="theme-color" content="#09090B">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,27 +21,24 @@
 </head>
 <body>
   <div class="bg-atmosphere" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-scanlines"></div>
-    <div class="bg-noise"></div>
+    <div class="bg-grid-plane"></div>
+    <div class="bg-amber-glow"></div>
   </div>
 
   <a href="#main-content" class="skip-link visually-hidden" data-i18n="a11y.skipToContent">
-    Nội dung chính
+    Chuyển tới nội dung chính
   </a>
 
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <div class="header-brand-group">
         <a class="site-logo" href="#top" data-i18n-aria="a11y.homeLabel" aria-label="Trang chủ DEEZZY">
-          <span class="logo-bracket" aria-hidden="true">[</span>
           <span class="logo-mark" aria-hidden="true"></span>
           <span class="logo-text">DEEZZY</span>
-          <span class="logo-bracket" aria-hidden="true">]</span>
         </a>
         <span class="system-status" aria-live="off">
           <span class="status-pulse" aria-hidden="true"></span>
-          <span data-i18n="nav.systemStatus">TRẠNG THÁI HỆ THỐNG: Online</span>
+          <span data-i18n="nav.systemStatus">TRẠNG THÁI HỆ THỐNG: TRỰC TUYẾN</span>
         </span>
       </div>
 
@@ -57,17 +54,17 @@
             aria-label="Mở menu điều hướng"
           >
             <svg class="menu-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
-              <path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              <path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
             </svg>
             <span data-i18n="nav.menu">Menu</span>
           </button>
 
           <ul id="site-menu" class="site-menu" popover="auto">
-            <li><a href="#about" data-i18n="nav.about">Introduce</a></li>
-            <li><a href="#interests" data-i18n="nav.interests">Favourites</a></li>
-            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
-            <li><a href="#setup" data-i18n="nav.setup">Setup</a></li>
-            <li><a href="#contact" data-i18n="nav.contact">Hotline</a></li>
+            <li><a href="#about" data-i18n="nav.about">Giới thiệu</a></li>
+            <li><a href="#interests" data-i18n="nav.interests">Sở thích</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Dự án</a></li>
+            <li><a href="#setup" data-i18n="nav.setup">Thiết lập</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Liên hệ</a></li>
           </ul>
         </nav>
 
@@ -96,11 +93,11 @@
           </div>
 
           <p class="hero-kicker" data-i18n="hero.headlineTag">
-            GenZ Có Chí Tò Mò Cao Về IT.
+            TƯ DUY TÒ MÒ. NGƯỜI TẠO SỐ. LUÔN THỬ NGHIỆM.
           </p>
 
           <h1 id="hero-heading" class="hero-title" tabindex="-1">
-            <span class="hero-brand glitch-text" data-text="DEEZZY">DEEZZY</span>
+            <span class="hero-brand">DEEZZY</span>
             <span class="hero-slogan">
               <span>BUILD.</span>
               <span>BREAK.</span>
@@ -110,62 +107,65 @@
           </h1>
 
           <p class="hero-lead" data-i18n="hero.supporting">
-            Thích Khám Phá Và Phá Đồ
+            Khám phá công nghệ, xây dựng những thứ mới và ghi lại hành trình.
           </p>
 
           <p class="hero-identity">
             <strong data-i18n="hero.identityPrefix">Đỗ Minh Đức</strong>
             <span class="muted-sep">—</span>
-            <span data-i18n="hero.identityAlias">Nick Name</span>
-            <span class="neon-handle">@deezzy</span>
+            <span data-i18n="hero.identityAlias">còn gọi là</span>
+            <span class="amber-handle">@deezzy</span>
           </p>
 
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary" data-magnetic>
-              <span data-i18n="hero.ctaProjects">PROJECT</span>
+              <span data-i18n="hero.ctaProjects">KHÁM PHÁ DỰ ÁN</span>
               <span class="btn-arrow" aria-hidden="true">→</span>
             </a>
             <a href="#about" class="btn btn-secondary" data-magnetic>
-              <span data-i18n="hero.ctaAbout">ABOUT ME</span>
+              <span data-i18n="hero.ctaAbout">VỀ TÔI</span>
             </a>
           </div>
         </div>
 
-        <aside
-          class="hero-terminal hud-panel"
-          data-parallax="-0.025"
-          data-i18n-aria="a11y.heroTerminal"
-          aria-label="Terminal hồ sơ tương tác"
-        >
-          <div class="hud-meta-bar" aria-hidden="true">
-            <span data-i18n="hero.hudCoord">TỌA ĐỘ // 22.4809° N, 103.9755° E</span>
-            <span data-i18n="hero.hudNode">NODE // DEEZZY-CODING-01</span>
-          </div>
-
-          <div class="terminal-bar">
-            <div class="terminal-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
+        <div class="hero-stage" data-parallax="-0.025">
+          <div class="depth-plate depth-plate-back" aria-hidden="true"></div>
+          <aside
+            class="hero-terminal depth-surface"
+            data-tilt
+            data-i18n-aria="a11y.heroTerminal"
+            aria-label="Terminal hồ sơ tương tác"
+          >
+            <div class="hud-meta-bar depth-layer-1" aria-hidden="true">
+              <span data-i18n="hero.hudCoord">TỌA ĐỘ // 22.4809° N, 103.9755° E</span>
+              <span data-i18n="hero.hudNode">NODE // DEEZZY-ARCHIVE-01</span>
             </div>
-            <span class="terminal-title" data-i18n="hero.terminalTitle">deezzy@arch-hyprland:~</span>
-            <span class="terminal-badge" data-i18n="hero.terminalBadge">TTY1</span>
-          </div>
 
-          <div class="terminal-tabs" role="tablist" data-i18n-aria="a11y.terminalTabs" aria-label="Chế độ xem terminal">
-            <button type="button" role="tab" aria-selected="true" aria-controls="term-panel" id="tab-whoami" data-cmd="whoami" data-i18n="hero.tabs.whoami">whoami</button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-focus" data-cmd="focus" data-i18n="hero.tabs.focus" tabindex="-1">focus</button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-env" data-cmd="env" data-i18n="hero.tabs.env" tabindex="-1">env</button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-log" data-cmd="log" data-i18n="hero.tabs.log" tabindex="-1">log</button>
-          </div>
+            <div class="terminal-bar depth-layer-1">
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title" data-i18n="hero.terminalTitle">deezzy@arch-hyprland:~</span>
+              <span class="terminal-badge" data-i18n="hero.terminalBadge">TTY1</span>
+            </div>
 
-          <div class="terminal-body" id="term-panel" role="tabpanel" aria-labelledby="tab-whoami">
-            <!-- Rendered from scripts/translations.js -->
-          </div>
+            <div class="terminal-tabs depth-layer-2" role="tablist" data-i18n-aria="a11y.terminalTabs" aria-label="Chế độ xem terminal">
+              <button type="button" role="tab" aria-selected="true" aria-controls="term-panel" id="tab-whoami" data-cmd="whoami" data-i18n="hero.tabs.whoami">whoami</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-focus" data-cmd="focus" data-i18n="hero.tabs.focus" tabindex="-1">focus</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-env" data-cmd="env" data-i18n="hero.tabs.env" tabindex="-1">env</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="term-panel" id="tab-log" data-cmd="log" data-i18n="hero.tabs.log" tabindex="-1">log</button>
+            </div>
 
-          <div class="terminal-grid-footer" aria-hidden="true">
-            <span data-i18n="hero.terminalFooterLeft">ARCHIVE_ID: DZY-001</span>
-            <span data-i18n="hero.terminalFooterRight">USER: GUEST</span>
-          </div>
-        </aside>
+            <div class="terminal-body depth-layer-2" id="term-panel" role="tabpanel" aria-labelledby="tab-whoami">
+              <!-- Rendered from scripts/translations.js -->
+            </div>
+
+            <div class="terminal-grid-footer depth-layer-1" aria-hidden="true">
+              <span data-i18n="hero.terminalFooterLeft">ARCHIVE_ID: DZY-001</span>
+              <span data-i18n="hero.terminalFooterRight">NGƯỜI DÙNG: KHÁCH</span>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -174,19 +174,19 @@
       <div class="container">
         <div class="section-header">
           <span class="section-index" data-i18n="about.index">01 // HỒ SƠ CÁ NHÂN</span>
-          <h2 id="about-heading" data-i18n="about.heading">Introduction</h2>
+          <h2 id="about-heading" data-i18n="about.heading">Giới thiệu</h2>
         </div>
 
         <div class="about-layout">
           <div class="about-statement">
             <p class="about-lead" data-i18n="about.lead">
-              Mình là Đỗ Minh Đức, Biệt Danh là Deezzy, Thích Khám Phá Công Nghệ Và Nghệ Thuật Y2K ggez.
+              Mình là Đỗ Minh Đức, thường được biết đến với tên Deezzy. Mình là một người trẻ đam mê công nghệ, thích lập trình, phát triển web, điện tử DIY, sáng tạo số và thử nghiệm những ý tưởng mới.
             </p>
             <p class="about-body" data-i18n="about.body1"></p>
             <p class="about-body" data-i18n="about.body2"></p>
           </div>
 
-          <ul class="about-facts hud-panel" id="about-facts" data-i18n-aria="a11y.aboutFacts" aria-label="Thông tin cốt lõi">
+          <ul class="about-facts depth-surface" data-tilt id="about-facts" data-i18n-aria="a11y.aboutFacts" aria-label="Thông tin cốt lõi">
             <!-- Rendered from scripts/translations.js -->
           </ul>
         </div>
@@ -202,7 +202,7 @@
           <p class="section-sub" data-i18n="interests.sub"></p>
         </div>
 
-        <div class="interests-grid" id="interests-grid">
+        <div class="interests-grid perspective-grid" id="interests-grid">
           <!-- Rendered from scripts/translations.js -->
         </div>
       </div>
@@ -212,8 +212,8 @@
     <section class="section reveal" id="projects" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-index" data-i18n="projects.index">03 // Lab</span>
-          <h2 id="projects-heading" data-i18n="projects.heading">Projects &amp; Experimental Lab</h2>
+          <span class="section-index" data-i18n="projects.index">03 // PHÒNG THÍ NGHIỆM</span>
+          <h2 id="projects-heading" data-i18n="projects.heading">Dự án &amp; Hướng thử nghiệm</h2>
           <p class="section-sub" data-i18n="projects.sub"></p>
         </div>
 
@@ -226,7 +226,7 @@
           <button type="button" class="filter-btn" data-filter="creative" aria-pressed="false" data-i18n="projects.filters.creative">Thử nghiệm Sáng tạo</button>
         </div>
 
-        <div class="lab-grid" id="projects-grid">
+        <div class="lab-grid perspective-grid" id="projects-grid">
           <!-- Dynamically rendered from scripts/data.js + translations.js -->
         </div>
       </div>
@@ -236,12 +236,12 @@
     <section class="section reveal" id="setup" aria-labelledby="setup-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-index" data-i18n="setup.index">04 // Setup</span>
-          <h2 id="setup-heading" data-i18n="setup.heading">Tech Setup</h2>
+          <span class="section-index" data-i18n="setup.index">04 // BẢNG ĐIỀU KHIỂN HỆ THỐNG</span>
+          <h2 id="setup-heading" data-i18n="setup.heading">Thiết lập Công nghệ</h2>
           <p class="section-sub" data-i18n="setup.sub"></p>
         </div>
 
-        <div class="setup-grid" id="setup-grid">
+        <div class="setup-grid perspective-grid" id="setup-grid">
           <!-- Dynamically rendered from scripts/translations.js -->
         </div>
       </div>
@@ -251,7 +251,7 @@
     <section class="section reveal" id="journey" aria-labelledby="journey-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-index" data-i18n="journey.index">05 // Historic</span>
+          <span class="section-index" data-i18n="journey.index">05 // NHẬT KÝ TIẾN TRÌNH</span>
           <h2 id="journey-heading" data-i18n="journey.heading">Hành trình Học tập</h2>
           <p class="section-sub" data-i18n="journey.sub"></p>
         </div>
@@ -266,12 +266,12 @@
     <section class="section section-contact reveal" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-index" data-i18n="contact.index">06 // CONTACT</span>
-          <h2 id="contact-heading" data-i18n="contact.heading">Hotline</h2>
+          <span class="section-index" data-i18n="contact.index">06 // KÊNH KẾT NỐI</span>
+          <h2 id="contact-heading" data-i18n="contact.heading">Liên hệ</h2>
           <p class="section-sub" data-i18n="contact.sub"></p>
         </div>
 
-        <div class="contact-box hud-panel" id="contact-box">
+        <div class="contact-box depth-surface" id="contact-box">
           <!-- Dynamically rendered from scripts/data.js + translations.js -->
         </div>
       </div>
@@ -280,7 +280,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-brand" data-i18n="footer.brand">DEEZZY — Vua chọc chó</p>
+      <p class="footer-brand" data-i18n="footer.brand">DEEZZY — KHO LƯU TRỮ SỐ CÁ NHÂN</p>
       <p class="footer-meta" data-i18n="footer.note"></p>
     </div>
   </footer>

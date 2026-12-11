@@ -14,12 +14,12 @@ export const PROJECTS_DATA = [
     vi: {
       name: "Kho Lưu Trữ Số Cá Nhân (DEEZZY)",
       description:
-        "Giao diện web cá nhân theo phong cách cyberpunk với hệ thống song ngữ VI/EN, con trỏ tùy biến và kiến trúc CSS design tokens thuần."
+        "Giao diện web cá nhân tối giản với hệ thống song ngữ VI/EN, hiệu ứng 2.5D mượt mà và kiến trúc CSS design tokens thuần."
     },
     en: {
       name: "Personal Digital Archive Interface",
       description:
-        "Cyberpunk-inspired personal web interface built with semantic HTML, design tokens, custom desktop cursor, and bilingual VI/EN support."
+        "Minimalist personal web interface built with semantic HTML, monochrome-amber design tokens, 2.5D motion, and bilingual VI/EN support."
     }
   },
   {

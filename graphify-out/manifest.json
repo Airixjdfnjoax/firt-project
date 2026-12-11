@@ -1,0 +1,56 @@
+{
+  "scripts/cursor.js": {
+    "mtime": 1796907299.053967,
+    "seen": 1797001867.5904932,
+    "ast_hash": "3c047092ee26a3fe41ff5d4e86d33e5d",
+    "semantic_hash": "3c047092ee26a3fe41ff5d4e86d33e5d"
+  },
+  "scripts/data.js": {
+    "mtime": 1796912412.1095967,
+    "seen": 1797001867.5905051,
+    "ast_hash": "3bc52f43ad71fa381b1f8f98196a1d3c",
+    "semantic_hash": "3bc52f43ad71fa381b1f8f98196a1d3c"
+  },
+  "scripts/effects.js": {
+    "mtime": 1796907299.0705228,
+    "seen": 1797001867.5905113,
+    "ast_hash": "832968c4358716f5e42c351bd0b37b62",
+    "semantic_hash": "832968c4358716f5e42c351bd0b37b62"
+  },
+  "scripts/main.js": {
+    "mtime": 1796907309.5299263,
+    "seen": 1797001867.590515,
+    "ast_hash": "89b534ffbd60346259ba5df303bf3d17",
+    "semantic_hash": "89b534ffbd60346259ba5df303bf3d17"
+  },
+  "scripts/translations.js": {
+    "mtime": 1796910768.203437,
+    "seen": 1797001867.5905185,
+    "ast_hash": "1cd221e5863c330f6f985c905c3e68b9",
+    "semantic_hash": "1cd221e5863c330f6f985c905c3e68b9"
+  },
+  "styles/main.css": {
+    "mtime": 1796907260.791482,
+    "seen": 1797001867.5905216,
+    "ast_hash": "22fa6d7cc9a01827c1a09f92bbf1526d",
+    "semantic_hash": "22fa6d7cc9a01827c1a09f92bbf1526d"
+  },
+  "README.md": {
+    "mtime": 1796907299.1090488,
+    "seen": 1797001867.590525,
+    "ast_hash": "de63da5198de0930629a79c62a3fc25e",
+    "semantic_hash": "de63da5198de0930629a79c62a3fc25e"
+  },
+  "index.html": {
+    "mtime": 1796909765.1677172,
+    "seen": 1797001867.590528,
+    "ast_hash": "8264a67d3f4a818ea38376d64f3c1600",
+    "semantic_hash": "8264a67d3f4a818ea38376d64f3c1600"
+  },
+  "assets/icons/favicon.svg": {
+    "mtime": 1796907200.2186263,
+    "seen": 1797001867.5905309,
+    "ast_hash": "81990a7dc46bd1c4e19a8b055fd96ea5",
+    "semantic_hash": "81990a7dc46bd1c4e19a8b055fd96ea5"
+  }
+}

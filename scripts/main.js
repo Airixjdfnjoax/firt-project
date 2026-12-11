@@ -327,7 +327,8 @@ function renderInterests(dict) {
   grid.replaceChildren();
   for (const item of dict.interests.items) {
     const article = document.createElement("article");
-    article.className = `interest-card interest-${item.id}`;
+    article.className = `interest-card depth-surface interest-${item.id}`;
+    article.setAttribute("data-tilt", "");
 
     const top = document.createElement("div");
     top.className = "interest-top";
@@ -381,7 +382,8 @@ function renderProjects(filter = "all") {
   for (const project of filtered) {
     const copy = project[state.lang] || project.en;
     const article = document.createElement("article");
-    article.className = "lab-card";
+    article.className = "lab-card depth-surface";
+    article.setAttribute("data-tilt", "");
 
     if (project.image) {
       const img = document.createElement("img");
@@ -463,7 +465,8 @@ function renderSetup(dict) {
   grid.replaceChildren();
   for (const panel of dict.setup.panels) {
     const article = document.createElement("article");
-    article.className = "setup-panel";
+    article.className = "setup-panel depth-surface";
+    article.setAttribute("data-tilt", "");
 
     const header = document.createElement("div");
     header.className = "setup-panel-header";
