@@ -124,7 +124,7 @@ export const CONTACT_CONFIG = [
     labelKey: "email",
     display: "karamcgod@gmail.com",
     href: "mailto:karamcgod@gmail.com",
-    external: false,
+    external: true,
     enabled: true
   },
   {
@@ -150,13 +150,28 @@ export const CONTACT_CONFIG = [
     href: "",
     external: false,
     enabled: false
-  },
-  {
-    id: "zalo",
-    labelKey: "zalo",
+  },  {
+    id: "phone",
+    labelKey: "phone",
     display: "0382030966",
     href: "",
     external: false,
     enabled: false
+  },  
+  {
+    id: "tiktok",
+    labelKey: "tiktok",
+    display: "tiktok.com/@dux.le.chavel",
+    href: "https://www.tiktok.com/@dux.le.cheval",
+    external: true,
+    enabled: true
+  },
+  {
+    id: "facebook",
+    labelKey: "facebook",
+    display: "facebook.com/deezzy.noi.loan",
+    href: "https://www.facebook.com/deezzy.noi.loan",
+    external: true,
+    enabled: true
   }
 ];
