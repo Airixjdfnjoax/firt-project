@@ -38,8 +38,8 @@ export const TRANSLATIONS = {
     hero: {
       status: "CURRENTLY EXPLORING",
       location: "CAM ĐƯỜNG / LÀO CAI / VIỆT NAM",
-      headlineTag: "TÒ MÒ VỀ CÔNG NGHỆ. THÍCH THỰC HÀNH. LUÔN THỬ NGHIỆM.",
-      supporting: "Coding, building things và ghi lại quá trình.",
+      headlineTag: "THÍCH NGHỊCH ĐIỆN . LÀM MẦU . ĐAM MÊ CÔNG NGHỆ ",
+      supporting: "Coding, building things và hỏng Win liên tục.",
       identityPrefix: "Đỗ Minh Đức",
       identityAlias: "aka",
       ctaProjects: "XEM PROJECTS",
@@ -119,13 +119,13 @@ export const TRANSLATIONS = {
       heading: "About Me",
 
       lead:
-        "Mình là Đỗ Minh Đức, thường dùng nickname Deezzy. Quan tâm đến Programming, Web Development, Hardware và Digital Design. Thích làm mầu và tự làm các project nhỏ.",
+        "Mình là Đỗ Minh Đức, nickname Deezzy nổi loạn. Cre Programming, Web Development, Hardware và Digital Design. Thích làm mầu và tự làm các project nhỏ.",
 
       body1:
-        "Hiện đang học tập tại Lào Cai, đang là học sinh lớp 12A3 và có dự định theo học tại trường Đại Học Điện Lực (EPU) ngành công nghệ thông tin. Mình bắt đầu với Python và C++, sau đó mở rộng sang Frontend Development, Browser Extensions và các công cụ AI hỗ trợ lập trình.",
+        "Hiện đang học tập tại Lào Cai, học sinh lớp 12A3, sinh năm 2009 và có dự định theo học tại trường Đại Học Điện Lực (EPU) ngành công nghệ thông tin. Khởi đầu với việc học Python và C++, sau đó mở rộng sang Frontend Development, Browser Extensions và vibe coding.",
 
       body2:
-        "Ngoài code, mình còn nghịch ESP32, Microcontroller, mạch điện và soldering. Những lúc rảnh háng chân vắt lên đầu mình thích chụp ảnh, chỉnh màu bằng Lightroom hoặc thử nghiệm Visual Effects.",
+        "Thích nghịch ESP32, Microcontroller, mạch điện và soldering. Những lúc rảnh háng chân vắt lên đầu thì thích chụp ảnh, chỉnh màu bằng Lightroom hoặc thử nghiệm Visual Effects.",
 
       facts: [
         { label: "FULL NAME", value: "Đỗ Minh Đức" },
@@ -139,7 +139,7 @@ export const TRANSLATIONS = {
     interests: {
       index: "02 // TECH STACK & INTERESTS",
       heading: "Fields of Interest",
-      sub: "Những lĩnh vực mình đang học, thực hành và thử nghiệm.",
+      sub: "Những lĩnh vực mình đang Cre, nghịch ngọm và 200 cái bugs.",
 
       items: [
         {
@@ -199,7 +199,7 @@ export const TRANSLATIONS = {
           badge: "PHOTOGRAPHY / FIELDWORK",
           title: "Photography & Exploration",
           desc:
-            "Chụp ảnh phong cảnh, Night Photography và ghi lại những chuyến đi. Quan tâm đến Composition, Exposure và hậu kỳ hình ảnh.",
+            "Chụp ảnh phong cảnh, Night Photography và Solo-trip. Quan tâm đến Composition, Exposure và hậu kỳ hình ảnh.",
           tags: [
             "Night Photography",
             "Landscape",
