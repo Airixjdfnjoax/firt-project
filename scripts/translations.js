@@ -362,9 +362,9 @@ export const TRANSLATIONS = {
 
     contact: {
       index: "06 // CONTACT",
-      heading: "Get in Touch",
+      heading: "In4",
       sub:
-        "Các kênh liên hệ công khai và thông tin cá nhân được cấu hình cho portfolio.",
+        "Các tài khoản MXH.",
 
       labels: {
         email: "EMAIL",
